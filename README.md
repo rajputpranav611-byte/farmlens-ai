@@ -25,6 +25,17 @@ The application presents disease insights, confidence information, severity asse
 
 ## ✨ Key Features
 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img width="300" alt="Screenshot 2026-12-28 233535" src="https://github.com/user-attachments/assets/af4c1325-9101-4c8c-811d-372cb85d8e16" />
+    </td>
+    <td align="center">
+      <img width="300" alt="Screenshot 2026-12-28 233909" src="https://github.com/user-attachments/assets/b43d9b68-acaa-4028-96ae-d0ff202e716d" />
+    </td>
+  </tr>
+</table>
+
 ### 📸 AI Crop Disease Analysis
 - Upload crop leaf images.
 - Capture images using a mobile camera.
