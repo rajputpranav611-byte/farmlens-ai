@@ -1,134 +1,182 @@
 # 🌱 FarmLens AI
 
-AI-powered crop disease detection platform built for **Bharat Academix CodeQuest 2026**.
+### AI-powered crop health analysis for smarter agricultural decisions.
 
-## Problem Statement
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://farmlens-ai-alpha.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black)](https://github.com/rajputpranav611-byte/farmlens-ai)
 
-Indian farmers often face crop losses due to delayed disease identification and lack of accessible agricultural guidance. Many farmers do not have immediate access to agricultural experts, resulting in reduced yield and increased treatment costs.
+FarmLens AI is an AI-powered agricultural application designed to help farmers identify potential crop diseases through leaf image analysis and receive accessible guidance for the next steps.
 
-## Solution
+Built for Bharat Academix CodeQuest 2026, the project focuses on making preliminary crop health insights easier to access through a mobile-friendly interface.
 
-FarmLens AI helps farmers identify crop diseases by analyzing images of crop leaves and providing:
+## 🎯 The Problem
 
-* Disease detection
-* Confidence score
-* Severity assessment
-* Treatment recommendations
-* Scan history tracking
-* Nearby agricultural store discovery
-* Mobile-friendly experience
+Farmers can experience significant crop losses when plant diseases are not identified early.
 
----
+Access to agricultural experts may be limited, and identifying symptoms manually can be difficult without sufficient knowledge.
 
-## Features
+FarmLens AI aims to make preliminary crop health analysis more accessible.
 
-### 📷 Crop Disease Detection
+## 💡 The Solution
 
-Upload or capture a crop image and receive disease analysis.
+FarmLens AI allows users to upload or capture a photograph of a crop leaf and receive an AI-generated analysis.
 
-### 📊 Disease Information
+The application presents disease insights, confidence information, severity assessments, and suggested treatment steps in an accessible format.
 
-* Disease name
-* Confidence percentage
-* Severity level
-* Suggested remedies
+## ✨ Key Features
 
-### 🕒 Scan History
+### 📸 AI Crop Disease Analysis
+- Upload crop leaf images.
+- Capture images using a mobile camera.
+- Analyze images using Gemini-powered AI workflows.
+- Display potential disease identification results.
 
-Stores previous analyses for future reference.
+### 📊 Crop Health Insights
+- Disease information.
+- Confidence information.
+- Severity assessment.
+- Suggested treatment recommendations.
 
-### 🗺️ Nearby Agri Stores
+### 📜 Scan History
+Keep track of previous crop analyses for easier reference.
 
-Locate agricultural stores through an interactive map.
+### 🌍 Nearby Agricultural Stores
+Explore nearby agricultural stores through an interactive map powered by Leaflet and OpenStreetMap.
 
-### 📱 Mobile-First Design
+### 📄 Export and Sharing
+- Generate downloadable PDF reports.
+- Share diagnostic information through supported sharing workflows.
 
-Optimized for smartphones and Progressive Web App deployment.
+### 📱 Mobile-Friendly Experience
+Designed with a responsive interface to make crop scanning and result viewing accessible on mobile devices.
 
----
+## 🔄 Application Workflow
 
-## Tech Stack
+```text
+Open FarmLens AI
+       |
+       v
+Upload or Capture Crop Image
+       |
+       v
+AI-Powered Image Analysis
+       |
+       v
+Crop Health Report
+       |
+       v
+Disease Insights & Recommendations
+       |
+       v
+Save / Export / Share Results
+       |
+       v
+Explore Nearby Agricultural Stores
+```
+
+## 🛠️ Technology Stack
 
 ### Frontend
+- React 18
+- Vite
+- Tailwind CSS
+- JavaScript
+- Leaflet
+- React Leaflet
 
-* React
-* Vite
-* Tailwind CSS
-* React Router
-* Leaflet Maps
+### Backend & AI
+- Node.js
+- Express.js
+- Google Gemini API
 
-### Backend / Services
-
-* Gemini API
-* Firebase (planned for production)
-* OpenStreetMap
+### Additional Libraries
+- html2canvas
+- jsPDF
+- Lucide React
 
 ### Deployment
+- Vercel
 
-* Vercel
+## 🏗️ Architecture
 
----
+FarmLens AI follows a frontend and backend-assisted architecture.
 
-## Architecture
+1. The user submits a crop image through the interface.
+2. The application processes the image-analysis request.
+3. The backend-assisted AI workflow communicates with Gemini.
+4. The generated analysis is presented as a crop health report.
+5. Users can review recommendations and use available history, export, and store discovery features.
 
-User → Upload Leaf Image → AI Analysis → Disease Report → Remedy Suggestions → Store Finder
+## 🚀 Getting Started
 
----
+### Prerequisites
 
-## Screens
+- Node.js
+- npm
+- Google Gemini API key
 
-### Home Screen
+### Clone the repository
 
-* Quick scan access
-* Crop selection
-* Recent scans
+```bash
+git clone https://github.com/rajputpranav611-byte/farmlens-ai.git
 
-### Scan Screen
+cd farmlens-ai
+```
 
-* Camera/upload support
-* Disease analysis workflow
+### Install dependencies
 
-### Result Screen
+```bash
+npm install
+```
 
-* Disease details
-* Severity assessment
-* Recommendations
+### Configure environment variables
 
-### History Screen
+Configure the Gemini API credentials required by the backend.
 
-* Previous scans
+Use the environment variable names expected by the existing server implementation. Never commit API keys or other secrets to GitHub.
 
-### Store Locator
+### Start the frontend
 
-* Nearby agricultural stores map
+```bash
+npm run dev
+```
 
----
+### Start the backend
 
-## Future Scope
+Open a second terminal:
 
-* Real TensorFlow.js crop disease model
-* Multi-language support
-* Offline diagnosis
-* Weather integration
-* Farmer community support
-* Government scheme recommendations
+```bash
+npm run dev:server
+```
 
----
+Follow the terminal output for the local application and backend addresses.
 
-## Impact
+## 🔮 Future Improvements
 
-FarmLens AI aims to empower farmers with faster disease identification, reduced crop loss, and improved agricultural decision-making.
+- Dedicated TensorFlow.js crop disease classification model.
+- Regional language support.
+- Improved offline capabilities.
+- Weather-based agricultural insights.
+- Farmer community features.
+- Government agricultural scheme discovery.
+- More comprehensive crop health information.
 
----
+## ⚠️ Important Disclaimer
 
-## Team
+FarmLens AI provides preliminary AI-generated crop health insights. Its predictions and treatment suggestions should not be treated as definitive agricultural diagnoses. Farmers should consult qualified agricultural experts before making important crop treatment decisions.
+
+## 👨‍💻 Creator
 
 **Pranav Baria**
 
+Computer Science & Engineering Student  
 Bharat Academix CodeQuest 2026 Participant
 
----
+## 🌐 Links
 
-## License
+- **Live Application:** https://farmlens-ai-alpha.vercel.app/
+- **GitHub Repository:** https://github.com/rajputpranav611-byte/farmlens-ai
 
-MIT License
+## 📄 License
+
+See the repository's license information.
